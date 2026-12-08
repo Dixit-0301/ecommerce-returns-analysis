@@ -4,3 +4,6 @@
 - **Completed:** Created the project repository and initialized my daily tracking log.
 - **Next:** Set up project folders and inspect the starter dataset.
 - **Update:** Configured GitHub Desktop, generated 5,020 synthetic order rows and return records (`orders.csv` and `returns.csv`), and pushed the raw data pipeline to GitHub.
+### Day 02 — Data Cleaning, Feature Engineering & SQLite Pipeline
+- **Completed:** Built `clean_and_load.py` to deduplicate 5,020 raw orders down to 5,000 clean records, impute missing cities, engineer `gross_amount`, `discount_amount`, `net_revenue`, `is_returned`, and `days_to_return`, and load tables into `database/ecommerce.db`.
+- **SQL Analysis:** Created and executed `sql/business_analysis.sql` via `run_sql_analysis.py` to quantify overall return rate (~15.9%), revenue lost to returns, and return spikes across Fashion/Electronics, COD orders, and high-discount tiers.
