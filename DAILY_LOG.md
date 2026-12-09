@@ -7,3 +7,5 @@
 ### Day 02 — Data Cleaning, Feature Engineering & SQLite Pipeline
 - **Completed:** Built `clean_and_load.py` to deduplicate 5,020 raw orders down to 5,000 clean records, impute missing cities, engineer `gross_amount`, `discount_amount`, `net_revenue`, `is_returned`, and `days_to_return`, and load tables into `database/ecommerce.db`.
 - **SQL Analysis:** Created and executed `sql/business_analysis.sql` via `run_sql_analysis.py` to quantify overall return rate (~15.9%), revenue lost to returns, and return spikes across Fashion/Electronics, COD orders, and high-discount tiers.
+### Day 03 — EDA & Visualization Planning
+- **Planned:** Outlined Exploratory Data Analysis (`eda_charts.py`) to visualize category return rates, payment mode impact, and discount tier behavior from `database/ecommerce.db` in the next session.
