@@ -9,3 +9,5 @@
 - **SQL Analysis:** Created and executed `sql/business_analysis.sql` via `run_sql_analysis.py` to quantify overall return rate (~15.9%), revenue lost to returns, and return spikes across Fashion/Electronics, COD orders, and high-discount tiers.
 ### Day 03 — EDA & Visualization Planning
 - **Planned:** Outlined Exploratory Data Analysis (`eda_charts.py`) to visualize category return rates, payment mode impact, and discount tier behavior from `database/ecommerce.db` in the next session.
+### Day 04 — Exploratory Data Analysis & Visual Charts
+- **Completed:** Built and executed `eda_charts.py` using `sqlite3`, `pandas`, and `matplotlib` to query `database/ecommerce.db` and export 3 high-resolution (300 DPI) PNG charts inside `charts/` (`1_category_return_rate.png`, `2_payment_mode_returns.png`, and `3_top_return_reasons.png`).
