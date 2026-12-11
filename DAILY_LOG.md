@@ -11,3 +11,5 @@
 - **Planned:** Outlined Exploratory Data Analysis (`eda_charts.py`) to visualize category return rates, payment mode impact, and discount tier behavior from `database/ecommerce.db` in the next session.
 ### Day 04 — Exploratory Data Analysis & Visual Charts
 - **Completed:** Built and executed `eda_charts.py` using `sqlite3`, `pandas`, and `matplotlib` to query `database/ecommerce.db` and export 3 high-resolution (300 DPI) PNG charts inside `charts/` (`1_category_return_rate.png`, `2_payment_mode_returns.png`, and `3_top_return_reasons.png`).
+### Day 05 — Power BI Dashboard Planning
+- **Planned:** Outlined DAX measures (`Total Net Revenue`, `Return Rate %`, `Revenue Lost`) and executive KPI card layout to connect `data/processed/orders_enriched.csv` in Power BI Desktop during the next session. 
